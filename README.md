@@ -22,7 +22,7 @@ As pastas `figures/` e `tables/` incluem uma amostra dos resultados. A execuçã
 
 ## Requisitos
 
-MATLAB R2021b ou mais recente, sem toolboxes adicionais. O script foi desenvolvido e executado no MATLAB R2024b. O arquivo `.m` usa UTF-8 para preservar os rótulos acentuados das figuras.
+Desenvolvido e executado no MATLAB R2023a. Requisito mínimo: R2021b (o arquivo usa codificação UTF-8). O script usa apenas funções do MATLAB base.
 
 ## Como executar
 
